@@ -4,9 +4,9 @@
 
 Drop in two `.mrpack` exports. See which files changed, which warnings are new, and what a dedicated server would receive. Your packs stay on your device.
 
-**[Download PackLens.html](https://github.com/pumpingelephant-lang/packlens-mrpack/raw/HEAD/dist/PackLens.html)** · [View the source](src/) · [Give feedback](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/new?template=pilot.yml)
+**[Download PackLens-0.2.0.html](https://github.com/pumpingelephant-lang/packlens-mrpack/releases/download/v0.2.0/PackLens-0.2.0.html)** · [View the source](src/) · [Give feedback](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/new?template=pilot.yml)
 
-Save the file and open it in a modern browser. **Try example** works without a Minecraft install. If GitHub shows the source, use **Download raw file** on [the file page](dist/PackLens.html).
+Save the file and open it in a modern browser. **Try example** works without a Minecraft install. [Release notes and checksums](https://github.com/pumpingelephant-lang/packlens-mrpack/releases/tag/v0.2.0) are available for this preview.
 
 **v0.2.0 preview** · One offline HTML file and a Node CLI. English, Simplified Chinese and German.
 

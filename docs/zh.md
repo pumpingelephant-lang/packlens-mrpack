@@ -1,6 +1,6 @@
 # PackLens 中文使用手册
 
-[下载离线单文件](https://github.com/pumpingelephant-lang/packlens-mrpack/raw/HEAD/dist/PackLens.html) · [试用反馈](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/new?template=pilot.yml) · [返回项目首页](../README.md)
+[下载离线单文件](https://github.com/pumpingelephant-lang/packlens-mrpack/releases/download/v0.2.0/PackLens-0.2.0.html) · [试用反馈](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/new?template=pilot.yml) · [返回项目首页](../README.md)
 
 ## 先试一下
 
