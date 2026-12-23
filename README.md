@@ -4,7 +4,7 @@
 
 Drop in two `.mrpack` exports. See which files changed, which warnings are new, and what a dedicated server would receive. Your packs stay on your device.
 
-**[Download PackLens-0.2.0.html](https://github.com/pumpingelephant-lang/packlens-mrpack/releases/download/v0.2.0/PackLens-0.2.0.html)** · [View the source](src/) · [Give feedback](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/new?template=pilot.yml)
+**[Download PackLens-0.2.0.html](https://github.com/pumpingelephant-lang/packlens-mrpack/releases/download/v0.2.0/PackLens-0.2.0.html)** · [View the source](src/) · [Join the pilot](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/1) · [Give feedback](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/new?template=pilot.yml)
 
 Save the file and open it in a modern browser. **Try example** works without a Minecraft install. [Release notes and checksums](https://github.com/pumpingelephant-lang/packlens-mrpack/releases/tag/v0.2.0) are available for this preview.
 
@@ -31,9 +31,9 @@ Copper Vale is a fictional pack. The example includes local metadata that a bare
 
 The example contains one deliberate client dependency mismatch, four review items and two notes. Its JARs hold JSON metadata only. **Do not install the example packs.**
 
-## Try it on a release you know
+## [Join the five-maintainer pilot](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/1)
 
-Choose two consecutive exports for the same Minecraft version and loader. Compare the file changes to your own release notes. Was something missing or unexpectedly useful? [Tell us what changed your decision](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/new?template=pilot.yml). One sentence is enough. Please keep your archives, private paths, logs and full reports local.
+We’re looking for five Modrinth pack maintainers. Choose two consecutive exports for the same Minecraft version and loader. Compare the file changes to your own release notes. Was something missing or unexpectedly useful? [Tell us what changed your decision](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/new?template=pilot.yml). One sentence is enough. Please keep your archives, private paths, logs and full reports local.
 
 ## What is checked
 

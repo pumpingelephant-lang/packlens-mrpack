@@ -1,6 +1,6 @@
 # PackLens auf Deutsch
 
-[HTML-Datei herunterladen](https://github.com/pumpingelephant-lang/packlens-mrpack/releases/download/v0.2.0/PackLens-0.2.0.html) · [Feedback](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/new?template=pilot.yml) · [Zur Übersicht](../README.md)
+[HTML-Datei herunterladen](https://github.com/pumpingelephant-lang/packlens-mrpack/releases/download/v0.2.0/PackLens-0.2.0.html) · [Am Test teilnehmen](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/1) · [Feedback](https://github.com/pumpingelephant-lang/packlens-mrpack/issues/new?template=pilot.yml) · [Zur Übersicht](../README.md)
 
 ## Einstieg
 
