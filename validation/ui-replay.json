@@ -1,0 +1,7 @@
+{
+  "environment": "node-vm-dom",
+  "singleInputs": 70,
+  "pairs": 12,
+  "matchingExports": 81,
+  "matchingRejections": 1
+}

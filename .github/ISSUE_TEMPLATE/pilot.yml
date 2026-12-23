@@ -1,0 +1,27 @@
+name: Release review feedback
+description: Share one observation from trying PackLens on your own releases.
+title: "[Pilot] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. English, 中文 and Deutsch are welcome. Please omit pack files, logs, private names and full exports. A one-line answer is enough."
+  - type: textarea
+    id: experience
+    attributes:
+      label: What did you catch, miss or spend time dismissing?
+      description: A rule code or a short description of a change is enough.
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: Rough review time in minutes, without and with PackLens (optional)
+      placeholder: "15 without, 8 with"
+  - type: dropdown
+    id: repeat
+    attributes:
+      label: Have you used PackLens for another release?
+      options:
+        - First trial
+        - Used it again
+        - Decided against using it again

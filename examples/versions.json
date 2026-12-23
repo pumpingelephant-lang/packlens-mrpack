@@ -1,0 +1,46 @@
+[
+  {
+    "id": "DemoV018",
+    "project_id": "DemoLit1",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "dependencies": [
+      {
+        "dependency_type": "required",
+        "project_id": "DemoOil1",
+        "version_id": null
+      }
+    ],
+    "files": [
+      {
+        "hashes": {
+          "sha1": "020ebc16cfbd615a1ae09f8e61ad18a06c69293d",
+          "sha512": "da2d3ee6543ef5968b2d3dd513bc21c18b95a36db74a3289f1c3b195bfe857f7d722f474a464f506cf79455b24e197d3727b3786db9568a56c468abbbd259dd5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "DemoV017",
+    "project_id": "DemoLit1",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "dependencies": [],
+    "files": [
+      {
+        "hashes": {
+          "sha1": "cbafb997efdb60cf60b207db2fcee4b9755dc27f",
+          "sha512": "6b2905cc540a07cd023ad2f479d8c409f7ffd98c366ed1c5be32187660a8cfe8000b8db4e9aa2392ee472627c5cd37245b991b53d99146af4e5451e9887a43d5"
+        }
+      }
+    ]
+  }
+]

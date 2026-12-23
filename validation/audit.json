@@ -1,0 +1,55 @@
+{
+  "samples": 55,
+  "checks": {
+    "wrappedIndex": {
+      "TN": 54,
+      "TP": 1
+    },
+    "wrongIndex": {
+      "TN": 54,
+      "TP": 1
+    },
+    "emptyVersion": {
+      "TN": 54,
+      "TP": 1
+    },
+    "digest": {
+      "TN": 53,
+      "TP": 2
+    },
+    "badEnv": {
+      "TN": 53,
+      "TP": 2
+    },
+    "unknownEnv": {
+      "TN": 52,
+      "TP": 3
+    },
+    "visualServer": {
+      "TN": 36,
+      "TP": 19
+    },
+    "sharedVisual": {
+      "TN": 46,
+      "TP": 9
+    },
+    "privateFiles": {
+      "TN": 53,
+      "TP": 2
+    },
+    "serverList": {
+      "TP": 7,
+      "TN": 48
+    }
+  },
+  "counts": {
+    "TP": 47,
+    "FP": 0,
+    "FN": 0,
+    "TN": 503
+  },
+  "forge": {
+    "descriptors": 9,
+    "rules": 63
+  }
+}

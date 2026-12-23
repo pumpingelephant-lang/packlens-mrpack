@@ -1,0 +1,77 @@
+{
+  "archives": 8,
+  "uniqueContents": 18,
+  "totals": {
+    "entries": 22,
+    "matched": 22,
+    "before": 0,
+    "after": 21,
+    "changedBytes": 0
+  },
+  "results": [
+    {
+      "key": "A010",
+      "entries": 4,
+      "matched": 4,
+      "before": 0,
+      "after": 4,
+      "changedBytes": 0
+    },
+    {
+      "key": "A011",
+      "entries": 5,
+      "matched": 5,
+      "before": 0,
+      "after": 5,
+      "changedBytes": 0
+    },
+    {
+      "key": "A012",
+      "entries": 1,
+      "matched": 1,
+      "before": 0,
+      "after": 0,
+      "changedBytes": 0
+    },
+    {
+      "key": "A013",
+      "entries": 2,
+      "matched": 2,
+      "before": 0,
+      "after": 2,
+      "changedBytes": 0
+    },
+    {
+      "key": "A014",
+      "entries": 3,
+      "matched": 3,
+      "before": 0,
+      "after": 3,
+      "changedBytes": 0
+    },
+    {
+      "key": "A015",
+      "entries": 3,
+      "matched": 3,
+      "before": 0,
+      "after": 3,
+      "changedBytes": 0
+    },
+    {
+      "key": "A016",
+      "entries": 3,
+      "matched": 3,
+      "before": 0,
+      "after": 3,
+      "changedBytes": 0
+    },
+    {
+      "key": "B002",
+      "entries": 1,
+      "matched": 1,
+      "before": 0,
+      "after": 1,
+      "changedBytes": 0
+    }
+  ]
+}

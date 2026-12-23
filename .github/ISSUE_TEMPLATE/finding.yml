@@ -1,0 +1,39 @@
+name: Incorrect or missing finding
+description: Report a false alarm, missed case or confusing severity.
+title: "[Rule] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use invented IDs and example paths. A counts-only export is optional. Please keep private packs, logs, server lists and full exports off this public issue."
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What needs review?
+      options:
+        - False alarm
+        - Missed issue
+        - Severity or language
+        - Coverage or change status
+    validations:
+      required: true
+  - type: input
+    id: rule
+    attributes:
+      label: Version and rule code or missing check
+      placeholder: "0.2.0, forgeMissing"
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Minecraft, loader, side, input types and JAR coverage
+      placeholder: "1.21.1, NeoForge, server, two archives, 4/50"
+    validations:
+      required: true
+  - type: textarea
+    id: case
+    attributes:
+      label: Minimal example, expected outcome and actual result
+      description: Mention whether the result was checked in a separate instance.
+    validations:
+      required: true
